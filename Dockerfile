@@ -11,4 +11,4 @@ USER appuser
 # Expose the port that the application listens on.
 EXPOSE 8000
 # Run the application.
-CMD ["python","app/main.py"]
+CMD ["python","main.py"]
