@@ -30,7 +30,7 @@ spec:
               port: 8000
             periodSeconds: 2
             initialDelaySeconds: 0
-            failureTresold: 3
+            failureThresold: 3
             successThresold: 1
           ports:
             - containerPort: 8000
