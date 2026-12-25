@@ -67,6 +67,10 @@ NOTES = [
 def root():
     return {"root":"The app is launched"}
 
+@app.get("/ready")
+def readiness_pod():
+    return {"staus":"ready"}
+
 @app.get("/notes")
 def all_notes():
     if not NOTES:
