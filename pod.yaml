@@ -9,7 +9,7 @@ metadata:
 spec:
   containers:
     - name: fastapi-container
-      image: swagdeag733621/test:latest
+      image: swagdeag733621/devopspractise-server:latest
       imagePullPolicy: Always
 
       ports:
