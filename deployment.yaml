@@ -23,7 +23,15 @@ spec:
         - name: fastapi-container
           image: swagdeag733621/test:latest
           imagePullPolicy: Always
-
+          name: fastapi-deployment
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8000
+            periodSeconds: 2
+            initialDelaySeconds: 0
+            failureTresold: 3
+            successThresold: 1
           ports:
             - containerPort: 8000
               protocol: TCP
