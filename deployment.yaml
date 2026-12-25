@@ -30,8 +30,8 @@ spec:
               port: 8000
             periodSeconds: 2
             initialDelaySeconds: 0
-            failureThresold: 3
-            successThresold: 1
+            failureThreshold: 3
+            successThreshold: 1
           ports:
             - containerPort: 8000
               protocol: TCP
