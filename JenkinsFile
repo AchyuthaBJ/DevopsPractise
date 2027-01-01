@@ -5,12 +5,7 @@ pipeline {
 
         stage("Directory Change") {
             steps {
-                dir("/home/vagrant/DevopsPractise") {
-                    sh """
-                    kubectl apply -f deployment.yaml
-                    """
-                    
-                }
+                echo pwd
             }
         }
 
