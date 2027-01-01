@@ -21,9 +21,9 @@ spec:
     spec:
       containers:
         - name: fastapi-container
-          image: swagdeag733621/test:latest
+          image: swagdeag733621/devopspractise-server:latest
           imagePullPolicy: Always
-          name: fastapi-deployment  
+          name: fastapi-deploymentkubectl   
           ports:
             - containerPort: 8000
               protocol: TCP
