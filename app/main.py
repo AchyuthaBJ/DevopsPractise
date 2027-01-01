@@ -69,7 +69,7 @@ def root():
 
 @app.get("/ready")
 def readiness_pod():
-    return {"staus":"ready"}
+    return {"staus": "ready"}
 
 @app.get("/notes")
 def all_notes():
